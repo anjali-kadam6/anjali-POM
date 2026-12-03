@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
-import { LoginAction } from '../PageActions/LoginPageAction.spec.js';
-import { CheckBoxAdminAction } from '../PageActions/CheckBoxAdminAction.spec.js';
+import { LoginAction } from '../PageActions/LoginPageAction.js';
+import { CheckBoxAdminAction } from '../PageActions/CheckBoxAdminAction.js';
 
 test.describe('Delete First ESS User Using Checkbox', () => {
 

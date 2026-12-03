@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
-import { LoginAction } from '../PageActions/LoginPageAction.spec.js';
-import { AdminAction } from '../PageActions/AdminPageAction.spec.js';
+import { LoginAction } from '../PageActions/LoginPageAction.js';
+import { AdminAction } from '../PageActions/AdminPageAction.js';
 
 test.describe('Admin Module Tests', () => {
 

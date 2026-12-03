@@ -1,6 +1,6 @@
 
 import { test, expect } from "@playwright/test";
-import { LoginAction } from "../PageActions/LoginPageAction.spec.js";
+import { LoginAction } from "../PageActions/LoginPageAction.js";
 import { MyInfoPageAction } from "../PageActions/MyInfoPageAction.js";
 
 test("Update My Info Personal Details", async ({ page }) => {

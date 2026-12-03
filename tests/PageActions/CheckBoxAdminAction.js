@@ -1,4 +1,4 @@
-import { CheckBoxAdminObject } from '../PageObjects/CheckBoxAdminObject.spec.js';
+import { CheckBoxAdminObject } from '../PageObjects/CheckBoxAdminObject.js';
 
 export class CheckBoxAdminAction extends CheckBoxAdminObject {
 

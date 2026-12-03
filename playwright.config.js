@@ -4,6 +4,7 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
 
     testDir: './tests',
+    testMatch: '**/*TestScript*.js',
 
     timeout: 60000,
 
